@@ -36,8 +36,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/NederlandseDigitaleDienst/loep.git",
-        "ref": "v0.51.0",
-        "sha": "535a059635d87f89a7d94e73dd93b051a62b35da"
+        "ref": "v0.52.0",
+        "sha": "577f90660cb67bd36ae6ebc9be9030b41dbd505c"
       },
       "policy": {
         "installation": "AVAILABLE",
